@@ -1009,9 +1009,10 @@ Summary: How to get in touch with Phil Johnston II.
 ## Games | Phil Johnston II
 
 URL: https://philjohnstonii.com/games
-Summary: Five browser games by Phil Johnston, II, each on its own subdomain of philjohnstonii.com: Times Table Legends, Thin Air, Road Trip 50, Vortex Run, and Thornvale. They play in the browser and keep working offline.
+Summary: Six browser games by Phil Johnston, II, each on its own subdomain of philjohnstonii.com: Times Table Legends, Thin Air, Road Trip 50, Vortex Run, Thornvale, and Wordlings. They play in the browser and keep working offline.
 
-Multiplication, Morse code, the 50 states, tornado science, and a wild-cat clan saga. Open a game’s link to play it; on iPhone or iPad, add it to your Home Screen for full-screen play.
+Multiplication, Morse code, the 50 states, tornado science, a wild-cat clan saga, and this week’s vocabulary words. Open a game’s link to play it; on iPhone or iPad, add it to your Home Screen for full-screen play.
+Want one icon for all of them? Phil’s Games is a launcher page made for the Home Screen, and every game has a button that leads back to it.
 Times Table Legends
 Master multiplication from 1x1 to 12x12 in an epic offline adventure.
 Jump straight into play, follow the adventure mode, and check the progress view to see your level as you work through every table from 1 to 12.
@@ -1029,8 +1030,11 @@ vortex-run.philjohnstonii.com ›
 Saga of the Wild Clans.
 A 3D open-world wild-cat adventure. Play a young cat of the Pinewatch clan: learn to hunt, mark the borders, fetch healing herbs, drive off raiders, and keep a night vigil to earn your place. Best in landscape on iPad and iPhone, and plays offline.
 thornyvale.philjohnstonii.com ›
+Hatch your words. Grow your meadow.
+A spelling and vocabulary trainer for each week’s school word list. Type in the words and the bonus words, and every word becomes an egg that hatches and grows as you learn to spell it and what it means. Each kid gets their own player. Meanings are looked up in an online dictionary, so adding a new word works best with a connection; everything else plays offline.
+wordlings.philjohnstonii.com ›
 Looking for apps for iPhone, iPad, and the web? See Apps .
-All five games share one privacy policy and one set of terms of use : no accounts, no ads, and progress stays on your device.
+All six games share one privacy policy and one set of terms of use : no accounts, no ads, and progress stays on your device. Wordlings looks up word meanings online; the privacy policy says what that sends.
 
 ---
 
@@ -1046,7 +1050,7 @@ Phil spends much of his free time on familial duties, but when downtime allows, 
 ## Privacy (Games) | Phil Johnston II
 
 URL: https://philjohnstonii.com/privacy-games
-Summary: How the five browser games from Johnston Software & Services LLC (Times Table Legends, Thin Air, Road Trip 50, Vortex Run, and Thornvale) handle information. No accounts, no ads, and nothing you type into a game leaves your device.
+Summary: How the six browser games from Johnston Software & Services LLC (Times Table Legends, Thin Air, Road Trip 50, Vortex Run, Thornvale, and Wordlings) handle information. No accounts and no ads. What you type stays on your device, except the words Wordlings looks up in an online dictionary.
 
 This privacy policy describes how Johnston Software & Services LLC (“we,” “us,” or “our”) handles information when you play any of our browser games (each one “a Game,” together “the Games”):
 Times Table Legends (times-table-legends.philjohnstonii.com)
@@ -1054,21 +1058,26 @@ Thin Air (thinair.philjohnstonii.com)
 Road Trip 50 (roadtrip.philjohnstonii.com)
 Vortex Run (vortex-run.philjohnstonii.com)
 Thornvale (thornyvale.philjohnstonii.com)
-The short version: the Games have no accounts, no ads, and set no cookies. Your progress and anything you type into a Game stay on your device. We use privacy-first analytics that count visits without identifying anyone.
+Wordlings (wordlings.philjohnstonii.com)
+The short version: the Games have no accounts, no ads, and set no cookies. Your progress and anything you type into a Game stay on your device, with one exception: Wordlings sends each vocabulary word you add to an online dictionary to fetch its meaning (see Word Lookups in Wordlings ). Every Game except Wordlings uses privacy-first analytics that count visits without identifying anyone.
 Information Stored on Your Device
-Each Game saves a small amount of information in your browser’s local storage so you can pick up where you left off. This information stays on your device. The Games do not send it to us or to anyone else.
+Each Game saves a small amount of information in your browser’s local storage so you can pick up where you left off. This information stays on your device. The Games do not send it to us or to anyone else, apart from the word lookups in Wordlings described below.
 Every Game also remembers whether its “For parents” support tab is open or closed.
-Each Game also uses a service worker (a standard browser feature) to keep a copy of the Game’s own files on your device, so it can load and play without an internet connection. That copy contains only the Game itself, not information about you.
+Each Game also uses a service worker (a standard browser feature) to keep a copy of the Game’s own files on your device, so it can load and play without an internet connection. That copy contains only the Game itself, not information about you. In Wordlings, looking up the meaning of a new word still needs a connection.
 Thin Air reads keyboard and Morse key input, and Vortex Run reads touch, keyboard, and gamepad input. That input is used only inside the Game while you play.
 Information Collected Automatically
-The Games use Cloudflare Web Analytics to count visits and measure how fast the pages load. According to Cloudflare, it:
+Every Game except Wordlings uses Cloudflare Web Analytics to count visits and measure how fast the pages load. According to Cloudflare, it:
 Does not use cookies, local storage, or any other storage in your browser
 Does not “fingerprint” visitors for analytics, meaning it does not try to recognize a person from their IP address, browser details, or other data
 Does not track individual visitors across websites
 Collects page load timing, the page address, the referring page, browser, operating system, device type (such as phone or desktop), and country
 Receives your IP address as part of any web request, then discards it at the nearest Cloudflare data center and does not store it in its core databases or logs
-Analytics run only on the hosted Games at the addresses above. For details, see Cloudflare’s Web Analytics documentation , its description of the analytics script , and Cloudflare’s Privacy Policy .
+Analytics run only on the hosted Games at the addresses above, and not on Wordlings. For details, see Cloudflare’s Web Analytics documentation , its description of the analytics script , and Cloudflare’s Privacy Policy .
 The Games are hosted by Cloudflare. Like any web host, Cloudflare receives standard information with each request your browser makes, such as your IP address and browser type, in order to deliver the page and protect the service. Cloudflare handles that information under its Privacy Policy .
+Word Lookups in Wordlings
+When you add a word in Wordlings, the Game looks up its meaning in Simple English Wiktionary , a free dictionary run by the Wikimedia Foundation. To do that, your browser sends the word straight to Wikimedia. Like any web request, it also carries your IP address, your browser type, and the address of the Game. It carries no cookies, no player name, and no progress, and it does not pass through us.
+Every entry typed into the word list is looked up, so a name or phrase typed there by mistake is sent too. Meanings you type or edit yourself are not sent. A grown-up can turn lookups off under “For grown-ups” in the Game; with lookups off, nothing typed into Wordlings leaves the device. Wikimedia handles the requests it receives under the Wikimedia Foundation Privacy Policy .
+When read-aloud is on, Wordlings speaks words only with a voice your browser reports as built into the device, not an online speech service.
 Information We Do Not Collect
 We do not create user accounts or require a login.
 We do not collect names, email addresses, phone numbers, or payment information.
@@ -1076,16 +1085,18 @@ We do not use your location, microphone, camera, or contacts.
 We do not show ads, and we do not use advertising or tracking cookies.
 We do not sell, rent, or share personal information with anyone.
 Support Link (Ko-fi)
-Each Game’s opening screen has a “For parents” tab with a link to our page on Ko-fi , where grown-ups can choose to support the Games. It is a plain link: no Ko-fi code runs inside the Games, and nothing is sent to Ko-fi unless you follow the link. If you do, Ko-fi’s own privacy policy applies to anything you do there.
+Each Game has a “For parents” tab, on its opening screen or its grown-ups screen, with a link to our page on Ko-fi , where grown-ups can choose to support the Games. It is a plain link: no Ko-fi code runs inside the Games, and nothing is sent to Ko-fi unless you follow the link. If you do, Ko-fi’s own privacy policy applies to anything you do there.
 Children’s Privacy
 The Games are made for players of all ages, including children. They are built so that no personal information from a child, or anyone else, is collected by us:
 There are no accounts, chat, or ways to contact other players.
-Names and callsigns typed into a Game stay in that browser on that device.
+Player names and callsigns typed into a Game stay in that browser on that device.
+Wordlings sends the vocabulary words a player adds to an online dictionary, as described above, unless a grown-up turns that off. It never sends the player’s name.
 The analytics described above do not identify players.
 Parents and guardians can see and remove everything a Game has saved by clearing that site’s data in the browser (see Your Choices ). If you believe we have received personal information from a child, contact us and we will delete it.
 Choose what name to type. The callsign in Thin Air is optional, and Thornvale starts with a ready-made name. Road Trip 50 asks for a name for each player, but it can be a nickname or initials.
+Turn off word lookups. In Wordlings, open “For grown-ups” and switch off “Look up meanings online,” then type each meaning yourself.
 Reset a Game. Some Games offer a reset or remove-player option in their settings.
-Delete everything. Clear the browsing data for the Game’s address in your browser’s settings, or delete the Game from your Home Screen if you added it there. This removes all saved progress, names, settings, and the offline copy.
+Delete everything. Clear the browsing data for the Game’s address in your browser’s settings, or delete the Game from your Home Screen if you added it there. This removes all saved progress, names, settings, and the offline copy. In Wordlings, removing a player under “For grown-ups” also deletes that player’s words and progress.
 Block analytics. Content blockers that block cloudflareinsights.com stop the analytics without affecting play.
 Changes to This Policy
 We may update this privacy policy from time to time. Changes will be posted on this page with an updated effective date.
@@ -1236,11 +1247,11 @@ Privacy policy · Terms of service
 ## Terms (Games) | Phil Johnston II
 
 URL: https://philjohnstonii.com/terms-games
-Summary: Terms of use for the five free browser games from Johnston Software & Services LLC: Times Table Legends, Thin Air, Road Trip 50, Vortex Run, and Thornvale.
+Summary: Terms of use for the six free browser games from Johnston Software & Services LLC: Times Table Legends, Thin Air, Road Trip 50, Vortex Run, Thornvale, and Wordlings.
 
-These terms of use (“Terms”) cover the browser games provided by Johnston Software & Services LLC (“we,” “us,” or “our”): Times Table Legends , Thin Air , Road Trip 50 , Vortex Run , and Thornvale (each one “a Game,” together “the Games”). By playing a Game, you agree to these Terms. If a child is playing, a parent or guardian agrees to these Terms on their behalf.
+These terms of use (“Terms”) cover the browser games provided by Johnston Software & Services LLC (“we,” “us,” or “our”): Times Table Legends , Thin Air , Road Trip 50 , Vortex Run , Thornvale , and Wordlings (each one “a Game,” together “the Games”). By playing a Game, you agree to these Terms. If a child is playing, a parent or guardian agrees to these Terms on their behalf.
 Using the Games
-The Games are free to play in a web browser, online or offline. They are made for learning and fun. You may play them for personal, non-commercial use, including at home and in classrooms.
+The Games are free to play in a web browser, online or offline (in Wordlings, looking up the meaning of a new word needs a connection). They are made for learning and fun. You may play them for personal, non-commercial use, including at home and in classrooms.
 You agree not to:
 Copy, sell, or republish a Game, or present it as your own
 Interfere with or try to disrupt the sites that host the Games
@@ -1252,10 +1263,11 @@ We work to keep the Games accurate, but they are games, and they may contain mis
 Learning content. Facts in the Games (multiplication tables, state capitals and abbreviations, Morse code, and weather science) may contain errors. Check anything important against a trusted source.
 Vortex Run is a simulation. Its tornadoes are simplified models for play and learning. It is not storm-safety guidance. In real severe weather, follow your local weather service and emergency officials, and never approach a tornado.
 Thin Air is practice. Learning Morse code in the Game does not license you to transmit on the radio. Transmitting on amateur radio frequencies requires a license from your country’s radio authority.
+Word meanings in Wordlings. Meanings and example sentences come from Simple English Wiktionary, which is written by volunteers and shared under the CC BY-SA 4.0 license. They may be wrong, may not match the teacher’s list, and may not suit every child. Read each meaning before play, and edit any that need it.
 Saved progress. Progress is stored only in your browser. Clearing browser data, changing devices, or a browser update can erase it, and we cannot restore it.
 THE GAMES ARE PROVIDED “AS IS” AND “AS AVAILABLE” WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENT.
 Intellectual Property
-The Games, including their design, code, artwork, sound, and text, are the property of Johnston Software & Services LLC. Playing a Game does not give you ownership of any part of it. You may share links to the Games freely.
+The Games, including their design, code, artwork, sound, and text, are the property of Johnston Software & Services LLC, with one exception: the meanings and example sentences Wordlings shows from Simple English Wiktionary belong to their authors and are shared under the CC BY-SA 4.0 license , which sets the rules for copying and reusing that text. Playing a Game does not give you ownership of any part of it. You may share links to the Games freely.
 Limitation of Liability
 To the maximum extent permitted by law, Johnston Software & Services LLC shall not be liable for any indirect, incidental, special, consequential, or punitive damages arising from your use of the Games, including but not limited to:
 Loss of saved progress or settings
@@ -1264,7 +1276,7 @@ Any action taken based on information in a Game
 Because the Games are free, our total liability for any claim arising from their use shall not exceed fifty US dollars (US$50).
 Changes and Discontinuation
 We may change, update, or stop offering any Game at any time. A copy you saved for offline play may keep working after we stop hosting it, but it will not receive updates.
-Our Games Privacy Policy explains what information the Games handle. In short: no accounts, no ads, and what you type into a Game stays on your device.
+Our Games Privacy Policy explains what information the Games handle. In short: no accounts, no ads, and what you type into a Game stays on your device, except the words Wordlings looks up in an online dictionary.
 Changes to These Terms
 We may update these Terms from time to time. Changes will be posted on this page with an updated effective date. Continued use of the Games after changes constitutes acceptance of the updated Terms.
 These Terms are governed by the laws of the State of Oregon, United States, without regard to conflict of law provisions.
@@ -1314,4 +1326,4 @@ Or visit: philjohnstonii.com/contact
 ---
 
 Source: https://philjohnstonii.com
-Last updated: 2026-11-30
+Last updated: 2026-12-02

@@ -25,7 +25,7 @@ Stop Letting Your AI Agents Be Generalists
 URL: https://philjohnstonii.com/apps
 Summary: Johnston Software & Services, LLC is an independent software company based in Tigard, Oregon, United States.
 
-Johnston Software & Services, LLC is an independent software company based in Tigard, Oregon, United States. We ship a focused portfolio of privacy-first utility apps for photographers, video producers, amateur radio operators, and distributed teams. Every product listed below is designed, developed, marketed, and supported by this company.
+Johnston Software & Services, LLC is an independent software company based in Tigard, Oregon, United States. We ship a focused portfolio of privacy-first utility apps for photographers, video producers, amateur radio operators, distributed teams, and people who type on e-ink tablets. Every product listed below is designed, developed, marketed, and supported by this company.
 Web app (installable PWA)
 The landscape photography forecast.
 Scores every forecast hour for landscape photography: golden hour, blue hour, fog, cloud drama, and tides, so photographers know when the light is worth chasing.
@@ -45,12 +45,17 @@ An HF propagation companion for licensed amateur radio operators.
 An HF band conditions companion for amateur radio operators, with band recommendations keyed to your Maidenhead grid square.
 SkyWave recommends a band worth trying right now from your grid square, with a confidence read, an NVIS visualization, saved locations, recommendation history, and a Home Screen widget. Backed by a 21-term propagation knowledge base.
 Learn more › skywaveradio.app ›
+Android e-ink tablets
+A keyboard made for e-ink.
+An on-screen keyboard that counts a key the moment your finger lands and keeps the keys still while you type.
+BRZO Keyboard draws in black on white, with no animations and no pop-up letters. Its corrections follow where your fingers land. It has no internet access, no ads, and no account. Made for and tested on the BOOX Note Air6 C. Coming to Google Play for $2.99, a one-time purchase.
+Learn more › Support › Privacy › Terms ›
 Looking for the browser games, like Thin Air and Road Trip 50? See Games .
 About the Company
 We build small, sharply scoped tools and support them directly. Our apps carry no advertising SDKs, no third-party analytics, and no user accounts. Where an app stores data, that data stays on the customer’s own device or in their own iCloud account.
 Each product publishes its own privacy policy and terms of use.
 © 2026 Johnston Software & Services, LLC. All rights reserved.
-Johnston Software & Services, LLC is not affiliated with Apple Inc. Apple, iPhone, iPad, Apple Watch, and Mac are trademarks of Apple Inc.
+Johnston Software & Services, LLC is not affiliated with Apple Inc. Apple, iPhone, iPad, Apple Watch, and Mac are trademarks of Apple Inc. The company is also not affiliated with Google LLC or with the maker of BOOX. Android and Google Play are trademarks of Google LLC. BOOX is a trademark of its owner.
 
 ---
 
@@ -978,6 +983,58 @@ I Built a Throwaway Tool to Cram Python in Two Days. The Lesson Wasn't About Pyt
 
 ---
 
+## BRZO Keyboard | Phil Johnston II
+
+URL: https://philjohnstonii.com/brzo-keyboard
+Summary: BRZO Keyboard is an Android keyboard made for e-ink tablets. It counts a key when your finger lands, keeps the keys still while you type, and has no internet access.
+
+An e-ink screen redraws slowly, and a redraw can flash or leave a faint trace behind. So a keyboard for e-ink should redraw as little as it can.
+BRZO Keyboard is built around that. It was made for one tablet, the BOOX Note Air6 C, and tested on that tablet.
+What it does for e-ink
+Counts the key when your finger lands
+The letter goes to your app right away. The keyboard does not wait for your finger to lift. Password fields are the exception: there, a key counts on the lift.
+Keeps the keys still
+No animations, no pop-up letters, and no sliding in or out. The letters on the keys are redrawn only when shift or caps lock changes them.
+Draws in black on white
+No grey anywhere, because grey looks rough on e-ink. Every line is at least 2 pixels wide.
+Waits before it suggests
+While you type, the suggestions bar stays as it is. It changes when you pause.
+Catches low taps on the space bar
+Thumbs can land just below the space bar. Those taps count as spaces too.
+Follows your hands
+Hands drift when you type without looking. Corrections use where each finger landed, how each hand has drifted, and the word before.
+What the tests showed
+Phil Johnston, who makes the app, ran these tests on his own BOOX Note Air6 C in December 2026, with early builds. He typed one 100-word passage. That is one person, one tablet, and one text, so your results will differ.
+Speed About 5 ms from finger to text box, the middle value of the typing runs. The Android keyboard he used before took 73 to 82 ms in the same test.
+Space bar 24 of 103 space taps landed below the space bar. All 103 counted.
+Corrections 86 of 100 words right, typing without looking at the keys. The same taps without corrections gave 50.
+The 5 ms does not include the time the e-ink screen takes to draw the letter. That part belongs to the app you type in.
+Pick the right refresh mode
+On a BOOX tablet, set the apps you type in to the Speed or Smooth refresh mode. In Regal mode, new letters look odd while you type.
+Everyday typing
+Layout. The keys follow the iPad layout.
+Numbers and symbols. Pull down on a key to type the number or symbol above its letter.
+Two key heights. Tall keys are 19 mm high. Short keys are 13 mm and leave more room for your text.
+Feedback. Choose nothing, an underline on the key, or a click.
+Corrections you can undo. A word changes only when another word fits clearly better. One tap on Delete brings back what you typed.
+Shortcuts. Tap space twice for a period. Tap shift twice, quickly, for caps lock.
+Your own words. The keyboard saves a word only when you tap to save it.
+The app asks for no permissions, so Android gives it no internet access. It has no analytics, no crash reports, no ads, and no account.
+What you type goes to the app you are typing in. The keyboard does not store it. Saved words stay on your tablet. An optional typing test records your taps on the tablet only, and you can delete those recordings in Settings.
+Some states, such as California and Texas, make apps ask the app store for the user’s age range. Where Google Play says that such a law applies to you, the app asks Google Play when you open it. It does nothing with the answer, because the keyboard is the same for every age.
+Read the privacy policy for the details.
+When can I get it? It is not out yet. It is coming to Google Play.
+What does it cost? $2.99, once. There is no subscription and there are no ads.
+Does it work on my tablet? It works on the BOOX Note Air6 C, the only tablet it is tested on. We cannot promise how it works on other models.
+Which languages does it have? English (US) only.
+What is missing? This version has no emoji, no swipe typing, and no voice typing.
+Where do I get help? Write to contact@philjohnstonii.com .
+BRZO Keyboard is made by Johnston Software & Services, LLC in Tigard, Oregon.
+It is not made, sponsored, or endorsed by the maker of BOOX, by Google LLC, or by Apple Inc. Android and Google Play are trademarks of Google LLC. iPad is a trademark of Apple Inc. BOOX is a trademark of its owner.
+Privacy policy · Terms of service
+
+---
+
 ## Consulting | Phil Johnston II
 
 URL: https://philjohnstonii.com/consulting
@@ -1044,6 +1101,46 @@ URL: https://philjohnstonii.com/photography
 Summary: Phil spends much of his free time on familial duties, but when downtime allows, he heads to the Oregon coast to chase unique photos.
 
 Phil spends much of his free time on familial duties, but when downtime allows, he heads to the Oregon coast to chase unique photos. From driftwood to weather, his interest lies in sharing unique perspectives.
+
+---
+
+## Privacy (BRZO Keyboard) | Phil Johnston II
+
+URL: https://philjohnstonii.com/privacy-brzo-keyboard
+Summary: BRZO Keyboard has no permissions and no internet access. It sends nothing to us. This policy says what stays on your tablet, when the app asks Google Play for your age range, and what Google Play and this website handle.
+
+This privacy policy describes how Johnston Software & Services, LLC (“we,” “us,” or “our”) handles information when you use the BRZO Keyboard application for Android (“the App”).
+The short version: we receive nothing from the App. It asks for no Android permissions, so it has no internet access. In some states it has to ask Google Play for your age range, and it does nothing with the answer.
+The App passes what you type to the app you are typing in. That app handles your text under its own privacy policy.
+The App does not store what you type. To correct mistakes and suggest words, it keeps a few recent words in memory and checks the text just before the cursor. It does not write them to storage.
+There are two exceptions: words you save and the typing test. Both happen only when you choose them, and both are described below.
+Information Stored on Your Tablet
+This information stays on your tablet. The App does not send it to us or to anyone else. Anyone who connects your unlocked tablet to a computer with a USB cable may be able to copy the typing test recordings. The App also leaves its data out of Android’s backup and device transfer, so it does not go to a cloud backup or a new device that way.
+Uninstalling the App deletes all of it.
+Some state laws, such as those in California and Texas, make apps ask the app store for the user’s age range.
+When. Only when you open the App’s own screen. The keyboard does not ask while you type in other apps.
+What the App asks. First it asks Google Play whether such a law applies to you. If not, it stops there. If so, it asks Google Play for your age range, such as “18 or older”. It does not ask for your birth date.
+What Google Play may send. The age range and how Google knows it. For a child’s account that a parent manages, it can also send whether the parent approved changes to the App, and a number for that installation.
+What the App does with it. Nothing. The App is the same for every age. It does not store the answer, show it, or send it to us or to anyone else.
+Google Play is a separate app on your tablet. It handles your age information under Google’s Privacy Policy . Google explains its age range settings on its help pages.
+Information We Do Not Collect
+We do not collect what you type.
+We do not collect your name, age, location, contacts, or device details through the App.
+We do not create user accounts or require login.
+The App contains no analytics, no crash reporting, and no ads.
+We do not sell, rent, or share personal information with anyone.
+You buy and download the App through Google Play. Google handles your account and payment under Google’s Privacy Policy . We do not receive your card or bank details.
+Google shows us order records for the App. If you have chosen to share usage and diagnostics data with Google, Google may also show us technical statistics about the App, such as crash rates. That data comes from Android and Google Play, not from the App.
+These pages are on philjohnstonii.com, not in the App. The website uses Cloudflare Web Analytics to count visits and measure how fast pages load. According to Cloudflare, it does not use cookies and does not track individual visitors across websites. Cloudflare also hosts the website, so it receives standard request information, such as your IP address and browser type, under Cloudflare’s Privacy Policy .
+If You Write to Us
+If you email us, we receive your email address and whatever you write. We use it to answer you.
+Children’s Privacy
+We do not receive personal information from the App about anyone, including children. Google Play may tell the App on your tablet that a user is under 18, as described in “Your Age Range.” That stays on the tablet, and the App does not keep it. If you believe a child has sent us personal information, for example by email, please contact us and we will delete it.
+Changes to This Policy
+We may update this privacy policy from time to time. Changes will be posted on this page with an updated effective date.
+If you have questions about this privacy policy, contact us at:
+Johnston Software & Services, LLC PO Box 230614 Tigard, OR 97281 contact@philjohnstonii.com
+Or visit: philjohnstonii.com/contact
 
 ---
 
@@ -1244,6 +1341,49 @@ Privacy policy · Terms of service
 
 ---
 
+## Terms (BRZO Keyboard) | Phil Johnston II
+
+URL: https://philjohnstonii.com/terms-brzo-keyboard
+Summary: Terms of service for BRZO Keyboard, an Android keyboard for e-ink tablets from Johnston Software & Services, LLC, sold as a one-time purchase through Google Play.
+
+These terms of service (“Terms”) govern your use of the BRZO Keyboard application for Android (“the App”) provided by Johnston Software & Services, LLC (“we,” “us,” or “our”). By using the App, you agree to these Terms.
+The App is an on-screen keyboard for Android e-ink tablets. When you buy it, we give you a personal, nonexclusive license to install and use it. You do not own the App itself.
+These Terms do not limit any rights that Google Play gives you, such as sharing a purchase with your family group.
+You agree to use the App only for lawful purposes and in accordance with these Terms.
+Purchase and Refunds
+The App is a one-time purchase through Google Play. It has no subscription and no in-app purchases.
+Google Play shows the price before you buy, and processes the payment under its own terms.
+Refunds are handled through Google Play, according to its refund policy.
+We may change the price for new purchases. A change does not affect a purchase you have already made.
+Accuracy and Disclaimers
+The App can correct a word wrongly, or miss a mistake. Check important text before you send it.
+The App is made for and tested on one tablet, the BOOX Note Air6 C. It may look or work differently on other devices.
+Test results we publish come from our own tests on that tablet. They are not a promise of the speed or accuracy you will get.
+THE APP IS PROVIDED “AS IS” AND “AS AVAILABLE” WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENT.
+Intellectual Property
+The App, including its design, code, content, and branding, is the property of Johnston Software & Services, LLC, except for the third-party material described below. You may not copy, modify, distribute, or reverse-engineer any part of the App that belongs to us.
+The App includes material from others, which remains under its own licenses:
+The word list is based on the one in the Android Open Source Project, under the Apache License 2.0 . It includes dictionaries © Lexiteria LLC, used by permission.
+The word pairs are based on Google Books Ngram data, under the Creative Commons Attribution 3.0 license .
+Google’s Play Age Signals library is used under Google’s terms .
+The App shows the credits and licenses in full under About, “Licenses and credits.” Nothing in these Terms limits the rights that those licenses give you.
+Android and Google Play are trademarks of Google LLC. BOOX is a trademark of its owner. We are not affiliated with Google LLC or with the maker of BOOX.
+Limitation of Liability
+To the maximum extent permitted by law, Johnston Software & Services, LLC shall not be liable for any indirect, incidental, special, consequential, or punitive damages arising from your use of the App, including but not limited to:
+Text that was corrected wrongly, mistyped, or lost
+Loss of saved words or other data stored on your device
+Any action taken based on text typed with the App
+Our total liability for any claim arising from use of the App shall not exceed the amount you paid for the App.
+We reserve the right to discontinue the App or any of its features at any time. You may stop using the App at any time by uninstalling it from your device.
+Changes to These Terms
+We may update these Terms from time to time. Changes will be posted on this page with an updated effective date. Continued use of the App after changes constitutes acceptance of the updated Terms.
+These Terms are governed by the laws of the State of Oregon, United States, without regard to conflict of law provisions.
+If you have questions about these Terms, contact us at:
+Johnston Software & Services, LLC PO Box 230614 Tigard, OR 97281 contact@philjohnstonii.com
+Or visit: philjohnstonii.com/contact
+
+---
+
 ## Terms (Games) | Phil Johnston II
 
 URL: https://philjohnstonii.com/terms-games
@@ -1326,4 +1466,4 @@ Or visit: philjohnstonii.com/contact
 ---
 
 Source: https://philjohnstonii.com
-Last updated: 2026-12-24
+Last updated: 2026-12-25

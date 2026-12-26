@@ -1016,11 +1016,11 @@ Layout. The keys follow the iPad layout.
 Numbers and symbols. Pull down on a key to type the number or symbol above its letter.
 Two key heights. Tall keys are 19 mm high. Short keys are 13 mm and leave more room for your text.
 Feedback. Choose nothing, an underline on the key, or a click.
-Corrections you can undo. A word changes only when another word fits clearly better. One tap on Delete brings back what you typed.
+Corrections you can undo. A word changes only when another word fits clearly better. One tap on Delete, right after the space, brings back what you typed.
 Shortcuts. Tap space twice for a period. Tap shift twice, quickly, for caps lock.
 Your own words. The keyboard saves a word only when you tap to save it.
 The app asks for no permissions, so Android gives it no internet access. It has no analytics, no crash reports, no ads, and no account.
-What you type goes to the app you are typing in. The keyboard does not store it. Saved words stay on your tablet. An optional typing test records your taps on the tablet only, and you can delete those recordings in Settings.
+What you type goes to the app you are typing in. The keyboard does not store it. Saved words stay on your tablet. An optional typing test records your taps and the text you type in it, on the tablet only, and you can delete those recordings in Settings.
 Some states, such as California and Texas, make apps ask the app store for the user’s age range. Where Google Play says that such a law applies to you, the app asks Google Play when you open it. It does nothing with the answer, because the keyboard is the same for every age.
 Read the privacy policy for the details.
 When can I get it? It is not out yet. It is coming to Google Play.
@@ -1466,4 +1466,4 @@ Or visit: philjohnstonii.com/contact
 ---
 
 Source: https://philjohnstonii.com
-Last updated: 2026-12-25
+Last updated: 2026-12-26

@@ -23,6 +23,7 @@
 - [Stop Letting Your AI Agents Be Generalists | Phil Johnston II](https://philjohnstonii.com/blog/stop-letting-your-ai-agents-be-generalists): I've been building two apps with AI agents doing most of the heavy lifting. One is a ham radio propagation tool for iOS. The other is a game for my daughter. Both started the same way: I gave the agent a prompt, it built something, and the result was fine. Just fine. Functional, forgettable, and looking like every other AI-generated app out there. Then I changed one thing, and the entire quality of the output shifted…
 - [The 80/20 Rule for AI Code Review | Phil Johnston II](https://philjohnstonii.com/blog/the-80-20-rule-for-ai-code-review): LLM-powered agents can simulate QA, security, and architecture expertise well enough to catch 80% of the issues a human reviewer would. The question is whether that last 20% still justifies the cost of a dedicated specialist.
 - [The Best Software I Use Has One User | Phil Johnston II](https://philjohnstonii.com/blog/the-best-software-i-use-has-one-user): Open the weather app on my phone and a cloudy forecast looks like a warning. Gray icon, maybe a raindrop, the quiet suggestion that I should stay home.
+- [The E-Ink Keyboard I Couldn't Find | Phil Johnston II](https://philjohnstonii.com/blog/the-e-ink-keyboard-i-couldnt-find): I tried to write one email on my BOOX tablet and got a wall of letters with no spaces. So I made a keyboard for e-ink that I can touch type on, the way I do on my iPad.
 - [The Last SaaS You’ll Ever Subscribe To | Phil Johnston II](https://philjohnstonii.com/blog/the-last-saas-youll-ever-subscribe-to): Most business software is a UI layer on top of well-documented rules. As LLMs get better at generating those interfaces on demand, the subscription model starts to look like a relic. This is what comes next.
 - [AI coding posts | Phil Johnston II](https://philjohnstonii.com/blog/topic/ai-coding): Posts by Phil Johnston II about AI coding.
 - [Career posts | Phil Johnston II](https://philjohnstonii.com/blog/topic/career): Posts by Phil Johnston II about Career.
@@ -48,4 +49,4 @@
 ## About
 
 Source: https://philjohnstonii.com
-Last updated: 2026-12-30
+Last updated: 2026-12-31

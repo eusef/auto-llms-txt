@@ -9,14 +9,14 @@
 URL: https://philjohnstonii.com/
 Summary: Phil Johnston - DevRel professional helping API-first transition to drive developer adoption in a world of agentic coding tools.
 
+Indie apps An Audience of Two: What a Weekend App Taught Me About Software Economics July 9, 2026
+An Audience of Two: What a Weekend App Taught Me About Software Economics
 Indie apps The Best Software I Use Has One User June 29, 2026
 The Best Software I Use Has One User
 AI coding I Built a Throwaway Tool to Cram Python in Two Days. The Lesson Wasn't About Python. May 1, 2026
 I Built a Throwaway Tool to Cram Python in Two Days. The Lesson Wasn't About Python.
 AI coding /insights report April 16, 2026
 /insights report
-AI coding Stop Letting Your AI Agents Be Generalists April 16, 2026
-Stop Letting Your AI Agents Be Generalists
 
 ---
 
@@ -48,8 +48,8 @@ Learn more › skywaveradio.app ›
 Android e-ink tablets
 A keyboard made for e-ink.
 An on-screen keyboard that counts a key the moment your finger lands and keeps the keys still while you type.
-BRZO Keyboard draws in black on white, with no animations and no pop-up letters. Its corrections follow where your fingers land. It has no internet access, no ads, and no account. Made for and tested on the BOOX Note Air6 C. Coming to Google Play for $2.99, a one-time purchase.
-Learn more › Support › Privacy › Terms ›
+BRZO Keyboard draws in black on white, with no animations and no pop-up letters. Its corrections follow where your fingers land. It has no internet access, no ads, and no account. Made for and tested on the BOOX Note Air6 C. On Google Play in the United States for $2.99, a one-time purchase.
+Learn more › Google Play › Support › Privacy › Terms ›
 Looking for the browser games, like Thin Air and Road Trip 50? See Games .
 About the Company
 We build small, sharply scoped tools and support them directly. Our apps carry no advertising SDKs, no third-party analytics, and no user accounts. Where an app stores data, that data stays on the customer’s own device or in their own iCloud account.
@@ -84,12 +84,12 @@ The pandemic forced a natural experiment that most DevRel teams would never have
 Digital-first developer acquisition can outperform events. Not because events are bad, but because content scales in ways that conference booths cannot. A tutorial published in 2020 is still generating signups today. A conference booth generates leads for three days.
 Specificity wins. Developers don’t search for your product name. They search for their problem. Content that matches the problem (“how to track a delivery fleet in real time”) outperforms content that matches your product (“HERE Technologies API tutorial”).
 DevRel and product management are the same muscle. The skills that make someone good at developer relations (understanding developer needs, reducing friction, thinking in adoption funnels) are the same skills that make someone good at developer-focused product management. The HERE experience proved that to me firsthand.
+Indie apps The E-Ink Keyboard I Couldn't Find December 30, 2026
+The E-Ink Keyboard I Couldn't Find
 Indie apps An Audience of Two: What a Weekend App Taught Me About Software Economics July 9, 2026
 An Audience of Two: What a Weekend App Taught Me About Software Economics
 Indie apps The Best Software I Use Has One User June 29, 2026
 The Best Software I Use Has One User
-AI coding I Built a Throwaway Tool to Cram Python in Two Days. The Lesson Wasn't About Python. May 1, 2026
-I Built a Throwaway Tool to Cram Python in Two Days. The Lesson Wasn't About Python.
 
 ---
 
@@ -121,12 +121,12 @@ Not everything should be built this way. The magic of my G-Fest app is exactly t
 But if your product’s core pitch was “we’ll do the tedious custom work so you don’t have to,” that pitch is worth revisiting, because the tedious custom work got a lot cheaper this year. The good news, and I mean this, is that the same shift making old moats leaky is handing everyone a brand new way to build. I just used it to make sure my son and I don’t miss the costume contest.
 G-Fest: https://www.g-festcon.com
 The app: https://gfest.phils.pics
+Indie apps The E-Ink Keyboard I Couldn't Find December 30, 2026
+The E-Ink Keyboard I Couldn't Find
 Indie apps The Best Software I Use Has One User June 29, 2026
 The Best Software I Use Has One User
 AI coding I Built a Throwaway Tool to Cram Python in Two Days. The Lesson Wasn't About Python. May 1, 2026
 I Built a Throwaway Tool to Cram Python in Two Days. The Lesson Wasn't About Python.
-AI coding /insights report April 16, 2026
-/insights report
 
 ---
 
@@ -154,12 +154,12 @@ First, developer programs at hardware companies are fundamentally different from
 Second, enterprise partnerships and indie developer communities require completely different approaches. At GoPro, the value was in enterprise partnerships, not a long tail of indie developers. Knowing which model fits your company is the most important strategic decision in early-stage DevRel.
 Third, the zero-to-one phase is mostly about internal selling. You spend more time in slide decks and executive meetings than you do writing documentation. That’s normal, and it’s necessary. The program doesn’t exist until the organization believes it should.
 GoPro taught me how to build something from nothing at a company that had never invested in developers before. That pattern, making the case internally, shipping the infrastructure, landing the first partners, and scaling the program, is the same one I’ve repeated at BMW and 1Password, and the same one I bring to every fractional engagement today.
+Indie apps The E-Ink Keyboard I Couldn't Find December 30, 2026
+The E-Ink Keyboard I Couldn't Find
 Indie apps An Audience of Two: What a Weekend App Taught Me About Software Economics July 9, 2026
 An Audience of Two: What a Weekend App Taught Me About Software Economics
 Indie apps The Best Software I Use Has One User June 29, 2026
 The Best Software I Use Has One User
-AI coding I Built a Throwaway Tool to Cram Python in Two Days. The Lesson Wasn't About Python. May 1, 2026
-I Built a Throwaway Tool to Cram Python in Two Days. The Lesson Wasn't About Python.
 
 ---
 
@@ -193,12 +193,12 @@ What This Means
 As on-demand software proliferates, the differentiator shifts from functionality to experience. Code becomes commodity. Data standards become infrastructure. SDLC becomes automated. What remains is the experience layer: the visual and interaction design that makes software feel like it was made for a human, not generated by a machine.
 The people who know how to create that experience, who think in visual systems, who can maintain aesthetic consistency across complex interactive environments, who work iteratively under tight constraints, are game artists. They have been training for this moment for 30 years.
 If you are building AI-generated tools and wondering why they feel generic, the answer is not better prompts. It is better art direction. And the talent pool for that skill is sitting in studios making virtual worlds, waiting for someone to realize their skills apply far beyond games.
+Indie apps The E-Ink Keyboard I Couldn't Find December 30, 2026
+The E-Ink Keyboard I Couldn't Find
 Indie apps An Audience of Two: What a Weekend App Taught Me About Software Economics July 9, 2026
 An Audience of Two: What a Weekend App Taught Me About Software Economics
 Indie apps The Best Software I Use Has One User June 29, 2026
 The Best Software I Use Has One User
-AI coding I Built a Throwaway Tool to Cram Python in Two Days. The Lesson Wasn't About Python. May 1, 2026
-I Built a Throwaway Tool to Cram Python in Two Days. The Lesson Wasn't About Python.
 
 ---
 
@@ -222,12 +222,12 @@ What if you don’t have time to individually reach out to every developer?
 Start small and focus on a few key contributors, or consider setting up a process where community members can nominate each other to share.
 How do you measure the success of this approach?
 We look at engagement over time, track how many developers participate, and see how the overall community engagement grows with these authentic stories.
+Indie apps The E-Ink Keyboard I Couldn't Find December 30, 2026
+The E-Ink Keyboard I Couldn't Find
 Indie apps An Audience of Two: What a Weekend App Taught Me About Software Economics July 9, 2026
 An Audience of Two: What a Weekend App Taught Me About Software Economics
 Indie apps The Best Software I Use Has One User June 29, 2026
 The Best Software I Use Has One User
-AI coding I Built a Throwaway Tool to Cram Python in Two Days. The Lesson Wasn't About Python. May 1, 2026
-I Built a Throwaway Tool to Cram Python in Two Days. The Lesson Wasn't About Python.
 
 ---
 
@@ -256,12 +256,12 @@ The pattern is simple. When output from my agent workflows plateaus, I open a fr
 The goal isn’t to replace my existing stack. It’s to get a second opinion from something that isn’t trapped in my thinking. Once the fresh agent identifies gaps or new approaches, I bring those insights back into my main workflow. The existing agents do the implementation. The fresh agent just tells me what I’m missing.
 I’m running the same technique on a second widget now, this one for solar flux data. If the pattern holds across both cases, it’s not a one-off. It’s a repeatable step in the process.
 The broader point is this: the agents I’ve trained on my project know a lot about my project. But they also know too much about my version of it. Sometimes the most productive thing I can do is talk to someone who’s never heard of it.
+Indie apps The E-Ink Keyboard I Couldn't Find December 30, 2026
+The E-Ink Keyboard I Couldn't Find
 Indie apps An Audience of Two: What a Weekend App Taught Me About Software Economics July 9, 2026
 An Audience of Two: What a Weekend App Taught Me About Software Economics
 Indie apps The Best Software I Use Has One User June 29, 2026
 The Best Software I Use Has One User
-AI coding I Built a Throwaway Tool to Cram Python in Two Days. The Lesson Wasn't About Python. May 1, 2026
-I Built a Throwaway Tool to Cram Python in Two Days. The Lesson Wasn't About Python.
 
 ---
 
@@ -306,12 +306,12 @@ Trust : People will only embrace these tools if they feel safe, human-centered, 
 Critical thinking : Micro-niche tools should enhance human insight, not replace it.
 Micro-niche AI tools won’t replace human creativity. They’ll act more like invisible co-developers, unlocking human creativity. I have experienced this. Cool “apps” that are really just features have been kicking around in my mind for years, maybe even decades. Only until recently have they just been ideas, now I can throw an LLM at the idea and have it prototyped and iterated a few times before lunch.
 Instead of a future where everyone uses the same software, I see a future where everyone has their own ideas—built for them in the form of software, by AI, in real time.
+Indie apps The E-Ink Keyboard I Couldn't Find December 30, 2026
+The E-Ink Keyboard I Couldn't Find
 Indie apps An Audience of Two: What a Weekend App Taught Me About Software Economics July 9, 2026
 An Audience of Two: What a Weekend App Taught Me About Software Economics
 Indie apps The Best Software I Use Has One User June 29, 2026
 The Best Software I Use Has One User
-AI coding I Built a Throwaway Tool to Cram Python in Two Days. The Lesson Wasn't About Python. May 1, 2026
-I Built a Throwaway Tool to Cram Python in Two Days. The Lesson Wasn't About Python.
 
 ---
 
@@ -343,12 +343,12 @@ Who This Is For
 I work best with API-first companies, developer tool startups, and platform teams that have a working product but haven’t yet built the developer go-to-market motion around it. If you have an API and you’re wondering why adoption is flat, or if you’ve heard about llms.txt and MCP servers but don’t know where to start, that’s my wheelhouse.
 I’m based in Portland, Oregon, and I’ve been remote-first since 2019. I’ve worked across automotive (BMW), consumer hardware (GoPro), location intelligence (HERE Technologies), and cybersecurity (1Password). The common thread across all of them: building ecosystems that turn a product into a platform.
 If any of this resonates, I’d like to hear about what you’re building. You can reach me through the contact form on my site.
+Indie apps The E-Ink Keyboard I Couldn't Find December 30, 2026
+The E-Ink Keyboard I Couldn't Find
 Indie apps An Audience of Two: What a Weekend App Taught Me About Software Economics July 9, 2026
 An Audience of Two: What a Weekend App Taught Me About Software Economics
 Indie apps The Best Software I Use Has One User June 29, 2026
 The Best Software I Use Has One User
-AI coding I Built a Throwaway Tool to Cram Python in Two Days. The Lesson Wasn't About Python. May 1, 2026
-I Built a Throwaway Tool to Cram Python in Two Days. The Lesson Wasn't About Python.
 
 ---
 
@@ -392,12 +392,12 @@ The buyer in front of your product is changing. The same person who would have b
 That’s not a threat to every category of dev tool. But it’s a threat to any category where the value was “we packaged this knowledge for you.” The agent now packages knowledge on demand, for one user, for one job.
 If you sell to developers, the question worth sitting with is: what’s left of your value once the buyer can build the version they actually want, in an afternoon, for free?
 I crammed Python in two days with a tool I built that morning. That’s not the interesting part. The interesting part is that this is normal now, and most products were not designed for buyers who can do that.
+Indie apps The E-Ink Keyboard I Couldn't Find December 30, 2026
+The E-Ink Keyboard I Couldn't Find
 Indie apps An Audience of Two: What a Weekend App Taught Me About Software Economics July 9, 2026
 An Audience of Two: What a Weekend App Taught Me About Software Economics
 Indie apps The Best Software I Use Has One User June 29, 2026
 The Best Software I Use Has One User
-AI coding /insights report April 16, 2026
-/insights report
 
 ---
 
@@ -461,12 +461,12 @@ Chain existing skills (PRD decomposition, ticket-loop, test-harness, architectur
 Test-harness-driven iteration loops
 The Dart shelf harness is the foundation for a closed-loop system where agents iterate against real app states until behavior matches a spec. Agent gets a bug report, reproduces it via a harness profile, writes a failing test, iterates while watching screenshots, and only stops when visual and functional assertions pass.
 Claude played Snake by BFS until it scored a perfect 10/10, after first dying repeatedly due to MCP latency. In a playful session, I asked Claude to play Snake. Initial attempts using MCP tools had too much roundtrip latency, so the snake kept dying. Claude pivoted to direct socket communication with per-step BFS replanning, achieved a perfect game, then packaged it up as a reusable script and agent guide.
+Indie apps The E-Ink Keyboard I Couldn't Find December 30, 2026
+The E-Ink Keyboard I Couldn't Find
 Indie apps An Audience of Two: What a Weekend App Taught Me About Software Economics July 9, 2026
 An Audience of Two: What a Weekend App Taught Me About Software Economics
 Indie apps The Best Software I Use Has One User June 29, 2026
 The Best Software I Use Has One User
-AI coding I Built a Throwaway Tool to Cram Python in Two Days. The Lesson Wasn't About Python. May 1, 2026
-I Built a Throwaway Tool to Cram Python in Two Days. The Lesson Wasn't About Python.
 
 ---
 
@@ -495,12 +495,12 @@ Years ago, I’d have sketched this out and said “cool idea, let’s build it,
 TUIs are underrated in 2025. With a little AI assist, they’ve become my go-to for building **flow tools**: helpers that don’t try to be polished apps, but instead quietly optimize my workflow.
 Do you have some tools you’ve Vibe-coded to share?
 I’m curious, do you have any personal apps have you created to improve your flow? TUIs, scripts, automations, weird one-offs?
+Indie apps The E-Ink Keyboard I Couldn't Find December 30, 2026
+The E-Ink Keyboard I Couldn't Find
 Indie apps An Audience of Two: What a Weekend App Taught Me About Software Economics July 9, 2026
 An Audience of Two: What a Weekend App Taught Me About Software Economics
 Indie apps The Best Software I Use Has One User June 29, 2026
 The Best Software I Use Has One User
-AI coding I Built a Throwaway Tool to Cram Python in Two Days. The Lesson Wasn't About Python. May 1, 2026
-I Built a Throwaway Tool to Cram Python in Two Days. The Lesson Wasn't About Python.
 
 ---
 
@@ -538,12 +538,12 @@ The key insight is that different tools excel at different things.
 Claude Chat is for thinking: research, brainstorming, strategic decisions. Claude Code and Cowork are for planning: PRDs, issue creation, architectural review. Cursor is for doing: fast, focused implementation.
 Trying to make one tool do everything is like using a hammer for screws. By matching each phase of development to the tool that’s best at it, keeping agent context small and focused, and always making agents plan before they act, I end up with well-architected applications and full test suites, built in a fraction of the time.
 The walk with the dog doesn’t hurt either.
+Indie apps The E-Ink Keyboard I Couldn't Find December 30, 2026
+The E-Ink Keyboard I Couldn't Find
 Indie apps An Audience of Two: What a Weekend App Taught Me About Software Economics July 9, 2026
 An Audience of Two: What a Weekend App Taught Me About Software Economics
 Indie apps The Best Software I Use Has One User June 29, 2026
 The Best Software I Use Has One User
-AI coding I Built a Throwaway Tool to Cram Python in Two Days. The Lesson Wasn't About Python. May 1, 2026
-I Built a Throwaway Tool to Cram Python in Two Days. The Lesson Wasn't About Python.
 
 ---
 
@@ -570,12 +570,12 @@ When one company holds decades of your career graph, losing access becomes catas
 I’m grateful for what LinkedIn enabled for me over the years. It genuinely mattered. This isn’t a rejection of that history.
 It’s simply an acknowledgment that it’s time for something more resilient.
 If you’re reading this and trying to find me, you already have.
+Indie apps The E-Ink Keyboard I Couldn't Find December 30, 2026
+The E-Ink Keyboard I Couldn't Find
 Indie apps An Audience of Two: What a Weekend App Taught Me About Software Economics July 9, 2026
 An Audience of Two: What a Weekend App Taught Me About Software Economics
 Indie apps The Best Software I Use Has One User June 29, 2026
 The Best Software I Use Has One User
-AI coding I Built a Throwaway Tool to Cram Python in Two Days. The Lesson Wasn't About Python. May 1, 2026
-I Built a Throwaway Tool to Cram Python in Two Days. The Lesson Wasn't About Python.
 
 ---
 
@@ -612,12 +612,12 @@ Why This Matters Now
 If my argument from the last post holds, that most business software is a regenerable UI layer over commodity logic, then the moat shifts. It is no longer about the application. It is about the data format and the interface contract.
 The companies that own the standards will have the same structural advantage that USB-IF has over every peripheral manufacturer. They will not make the tools. They will define the contracts that make the tools interoperable. And in a world where the tools themselves are generated on the fly, that contract layer becomes the most valuable piece of the stack.
 The next post in this series covers the other half of the reliability question: what happens when on-demand software needs to be trustworthy enough to use twice. That is where software development lifecycle practices come in, and why vibe coding is great for prototypes but terrible for anything you need to depend on.
+Indie apps The E-Ink Keyboard I Couldn't Find December 30, 2026
+The E-Ink Keyboard I Couldn't Find
 Indie apps An Audience of Two: What a Weekend App Taught Me About Software Economics July 9, 2026
 An Audience of Two: What a Weekend App Taught Me About Software Economics
 Indie apps The Best Software I Use Has One User June 29, 2026
 The Best Software I Use Has One User
-AI coding I Built a Throwaway Tool to Cram Python in Two Days. The Lesson Wasn't About Python. May 1, 2026
-I Built a Throwaway Tool to Cram Python in Two Days. The Lesson Wasn't About Python.
 
 ---
 
@@ -662,12 +662,12 @@ Base them on opinionated people. Real designers, real product thinkers, real dom
 The tension is the feature. When a design agent tells a product manager “no, that’s wrong, and here’s the principle it violates,” that’s not a bug in your process. That’s the moment where your product gets better.
 And if you’re running a dev tool company, pay attention to who’s making these decisions. It’s not just senior engineers anymore. It’s anyone with access to an AI agent and a problem to solve. Your go-to-market strategy needs to account for both.
 Confidence labels: All claims in this post are based on FACT from Phil’s direct experience building these projects. The section on dev tool distribution is INFERRED from these experiences combined with observed industry trends.
+Indie apps The E-Ink Keyboard I Couldn't Find December 30, 2026
+The E-Ink Keyboard I Couldn't Find
 Indie apps An Audience of Two: What a Weekend App Taught Me About Software Economics July 9, 2026
 An Audience of Two: What a Weekend App Taught Me About Software Economics
 Indie apps The Best Software I Use Has One User June 29, 2026
 The Best Software I Use Has One User
-AI coding I Built a Throwaway Tool to Cram Python in Two Days. The Lesson Wasn't About Python. May 1, 2026
-I Built a Throwaway Tool to Cram Python in Two Days. The Lesson Wasn't About Python.
 
 ---
 
@@ -703,12 +703,12 @@ If you are building AI-assisted workflows, the question is not “can AI replace
 For automated testing, vulnerability scanning, style compliance, and coverage analysis: let the acting experts handle it. They are better at consistency and scale than any human team.
 For design taste, strategic direction, novel risk assessment, and ethical judgment: keep humans in the loop. Not because AI cannot attempt these tasks, but because the cost of getting them wrong is high and the value of getting them right compounds over time.
 The 80/20 split is not a permanent ratio. As models improve, the boundary will shift. But the category of tasks that requires human judgment will not shrink to zero. It will just become more concentrated on the decisions that matter most.
+Indie apps The E-Ink Keyboard I Couldn't Find December 30, 2026
+The E-Ink Keyboard I Couldn't Find
 Indie apps An Audience of Two: What a Weekend App Taught Me About Software Economics July 9, 2026
 An Audience of Two: What a Weekend App Taught Me About Software Economics
 Indie apps The Best Software I Use Has One User June 29, 2026
 The Best Software I Use Has One User
-AI coding I Built a Throwaway Tool to Cram Python in Two Days. The Lesson Wasn't About Python. May 1, 2026
-I Built a Throwaway Tool to Cram Python in Two Days. The Lesson Wasn't About Python.
 
 ---
 
@@ -731,12 +731,55 @@ This is what I keep turning over in my head.
 For as long as software has existed, there has been a long tail of human needs that no product ever reached. The needs too specific, too small, too odd to be a market. You either bent yourself around the generic tool or you did without. That long tail is starting to get a floor underneath it. The needs that were too small to be a business are now big enough to be worth one person’s weekend. A market of one used to be unservable. Now it is servable, one person at a time, by the person who has the need.
 And that quietly widens who gets to build software at all. The person closest to a problem, the one who understands it well enough to describe it cleanly, is increasingly the person who makes the tool for it. Not because they learned to code in the old sense, but because describing the problem clearly is now most of the job. That is not the end of products. Products still win when a need is shared by millions. It is a new bottom layer forming underneath them, in all the places products were never going to go.
 I still use a normal weather app to decide whether to bring a jacket. It is good at the question almost everyone is asking. But when I am deciding whether the light will be worth the drive to the coast before dawn, I use the one I built. It has exactly one user. That is the whole point.
+Indie apps The E-Ink Keyboard I Couldn't Find December 30, 2026
+The E-Ink Keyboard I Couldn't Find
 Indie apps An Audience of Two: What a Weekend App Taught Me About Software Economics July 9, 2026
 An Audience of Two: What a Weekend App Taught Me About Software Economics
 AI coding I Built a Throwaway Tool to Cram Python in Two Days. The Lesson Wasn't About Python. May 1, 2026
 I Built a Throwaway Tool to Cram Python in Two Days. The Lesson Wasn't About Python.
-AI coding /insights report April 16, 2026
-/insights report
+
+---
+
+## The E-Ink Keyboard I Couldn't Find | Phil Johnston II
+
+URL: https://philjohnstonii.com/blog/the-e-ink-keyboard-i-couldnt-find
+Summary: I tried to write one email on my BOOX tablet and got a wall of letters with no spaces. So I made a keyboard for e-ink that I can touch type on, the way I do on my iPad.
+
+I was trying to write an email to my kids’ teacher on my BOOX, an Android tablet with an e-ink screen. What came out of the BOOX keyboard was illegible. No spaces, no punctuation, just letters run together.
+So I tried writing it with the pen, and that was just too slow. Dictating it wasn’t an option either, because I was in a crowded place.
+Three ways to get words into a tablet, and none of them could handle one ordinary email. It made the device almost impossible to adopt.
+I gave up on the BOOX keyboard and flipped through the others available. I installed one called HeliBoard. It was better, but it still wasn’t optimized for e-ink. So I went to the Google Play store to look for a keyboard that was, and I didn’t find any. That was the moment I decided to make my own. It’s called BRZO Keyboard , and it’s now on Google Play .
+The bar was my iPad
+I touch type on my iPad, and it just works. I don’t look at the keyboard. When I read back what I wrote, it’s 90 percent or more what I meant to type.
+That was my goal for the BOOX: a fast keyboard that catches every tap, and fixes the words and punctuation I miss while I keep typing.
+Catching the spaces
+My keyboard was better than the BOOX keyboard from the first install. It was catching my spaces and my punctuation mistakes.
+The space bar turned out to have a simple explanation. When I type without looking, my thumbs often land just below it, in a strip of screen that belongs to no key. In one of my tests, 24 of 103 space taps landed down there. My keyboard counts those as spaces.
+Then came autocorrect. It looks at where each finger landed and which word fits best, so it still works when my hands drift.
+I tested it against HeliBoard, the better of the two I’d been using. I typed the same 100-word passage on each, without looking at the keys:
+A later build got 91 and 92 words right, once with the tablet on its side and once upright. That’s one person, one tablet, and one passage, so your numbers will differ. It’s also right around the bar my iPad set.
+Knowing you hit the key
+On most tablets, a key flashes or pops up when you press it. An e-ink screen redraws slowly, and every redraw can leave a faint trace behind. So BRZO Keyboard keeps its keys still, and you choose how it answers a tap: nothing, an underline on the key, or a click.
+I use the click, and it works really well. It tells me a key landed without my looking down. There is limited smearing and ghosting on the screen, and it isn’t a distraction.
+Once all of that was in place, I uninstalled my other keyboards. BRZO Keyboard is the only one I use now.
+Real work on e-ink
+I use my BOOX for email, for my calendar, and for orchestrating my family and my business on the go. I also take it on my daily hikes, where I keep tabs on the work I have going with Claude, the AI assistant.
+None of that works if you can’t trust the keyboard. I put mine on Google Play because I wanted to share it with other people who are trying to do real work on a BOOX or another e-ink device.
+Before you buy it
+The standard Android keyboard and the BOOX keyboard are fine in a pinch. If you want accuracy and speed, BRZO Keyboard is for you.
+A few things to know first:
+It’s available worldwide on Google Play.
+I’ve tested it on one tablet, the BOOX Note Air6 C. It may work differently on others.
+It types US English only.
+It doesn’t handle handwriting or voice.
+If you need handwriting or voice, I’d like to hear about it. Tell me what you’re trying to do and how I can help: contact@philjohnstonii.com .
+You can get BRZO Keyboard on Google Play , or see how it works on the BRZO Keyboard page .
+Indie apps An Audience of Two: What a Weekend App Taught Me About Software Economics July 9, 2026
+An Audience of Two: What a Weekend App Taught Me About Software Economics
+Indie apps The Best Software I Use Has One User June 29, 2026
+The Best Software I Use Has One User
+AI coding I Built a Throwaway Tool to Cram Python in Two Days. The Lesson Wasn't About Python. May 1, 2026
+I Built a Throwaway Tool to Cram Python in Two Days. The Lesson Wasn't About Python.
 
 ---
 
@@ -773,12 +816,12 @@ If you are a founder building a SaaS product, the question to ask yourself is: w
 If you are a developer building tools for yourself or your team, you are already living in this future. Every script you generate, every dashboard you spin up, every workflow you automate with a prompt is on-demand software in its earliest form.
 And if you are a user who has ever been frustrated by software that almost does what you need, the future looks like this: you describe what you want, and the tool exists. Not a tool that was designed for a million users and sort of works for your case. A tool that was designed for you.
 That is the trajectory I see. Not the death of all SaaS overnight, but a steady erosion of the moats that justified subscription pricing in the first place. The companies that survive will be the ones that own the data layer, the integration standards, or the trust infrastructure. Everyone else is selling a UI that the user can rebuild themselves.
+Indie apps The E-Ink Keyboard I Couldn't Find December 30, 2026
+The E-Ink Keyboard I Couldn't Find
 Indie apps An Audience of Two: What a Weekend App Taught Me About Software Economics July 9, 2026
 An Audience of Two: What a Weekend App Taught Me About Software Economics
 Indie apps The Best Software I Use Has One User June 29, 2026
 The Best Software I Use Has One User
-AI coding I Built a Throwaway Tool to Cram Python in Two Days. The Lesson Wasn't About Python. May 1, 2026
-I Built a Throwaway Tool to Cram Python in Two Days. The Lesson Wasn't About Python.
 
 ---
 
@@ -843,6 +886,8 @@ Encouraging Developers to Share Their Stories in Their Own Words
 URL: https://philjohnstonii.com/blog/topic/indie-apps
 Summary: Posts by Phil Johnston II about Indie apps.
 
+Indie apps The E-Ink Keyboard I Couldn't Find December 30, 2026
+The E-Ink Keyboard I Couldn't Find
 Indie apps An Audience of Two: What a Weekend App Taught Me About Software Economics July 9, 2026
 An Audience of Two: What a Weekend App Taught Me About Software Economics
 Indie apps The Best Software I Use Has One User June 29, 2026
@@ -892,12 +937,12 @@ A user generates a maintenance tracking tool. The generation pipeline runs it th
 All of this happens in seconds, not weeks. The pipeline is automated, and the guardrails are codified. The user never sees the process. They just get software that works and keeps working.
 That is the vision. Not vibe coding with fingers crossed, but AI-generated software backed by the same engineering discipline that makes traditional software reliable. The SDLC is not dead. It is faster, automated, and more necessary than ever.
 The next post in this series steps back from the technical and asks a different question: when AI agents review each other’s work, acting as domain experts in QA, security, and architecture, is that review good enough? Or do we still need humans in the loop?
+Indie apps The E-Ink Keyboard I Couldn't Find December 30, 2026
+The E-Ink Keyboard I Couldn't Find
 Indie apps An Audience of Two: What a Weekend App Taught Me About Software Economics July 9, 2026
 An Audience of Two: What a Weekend App Taught Me About Software Economics
 Indie apps The Best Software I Use Has One User June 29, 2026
 The Best Software I Use Has One User
-AI coding I Built a Throwaway Tool to Cram Python in Two Days. The Lesson Wasn't About Python. May 1, 2026
-I Built a Throwaway Tool to Cram Python in Two Days. The Lesson Wasn't About Python.
 
 ---
 
@@ -927,12 +972,12 @@ Trust is the product. For security-focused developer tools, every interaction is
 Open source at scale requires journey-based thinking. When you have hundreds of projects, organizing around developer tasks rather than individual repos makes the ecosystem navigable and the priorities clear.
 DevRel is cross-functional or it’s just marketing. The value of developer relations comes from influencing product decisions, not just producing content. If DevRel doesn’t have a seat at the GTM table, it’s operating at a fraction of its potential.
 1Password was the most recent chapter in a career spent building developer programs at companies that hadn’t had them before. Each one, BMW, GoPro, HERE Technologies, and 1Password, taught me something different. Together, they form the foundation of the fractional DevRel practice I run today.
+Indie apps The E-Ink Keyboard I Couldn't Find December 30, 2026
+The E-Ink Keyboard I Couldn't Find
 Indie apps An Audience of Two: What a Weekend App Taught Me About Software Economics July 9, 2026
 An Audience of Two: What a Weekend App Taught Me About Software Economics
 Indie apps The Best Software I Use Has One User June 29, 2026
 The Best Software I Use Has One User
-AI coding I Built a Throwaway Tool to Cram Python in Two Days. The Lesson Wasn't About Python. May 1, 2026
-I Built a Throwaway Tool to Cram Python in Two Days. The Lesson Wasn't About Python.
 
 ---
 
@@ -974,12 +1019,12 @@ AI discoverability isn’t a separate discipline from developer relations. It’
 The difference is that the audience now includes machines as well as humans. Documentation that’s clear enough for a junior developer to follow is also clear enough for an LLM to parse. Tutorials that solve real problems get cited by AI assistants. Structured data that helps Google also helps ChatGPT.
 The companies that figure this out early will have a compounding advantage. Every piece of content, every MCP integration, every structured data improvement makes them more visible to AI tools, which drives more adoption, which generates more community content, which makes them even more visible. The flywheel effect is real, and it’s already spinning for the companies paying attention.
 The ones that wait will wonder why their organic growth flatlined while their competitors seem to be everywhere.
+Indie apps The E-Ink Keyboard I Couldn't Find December 30, 2026
+The E-Ink Keyboard I Couldn't Find
 Indie apps An Audience of Two: What a Weekend App Taught Me About Software Economics July 9, 2026
 An Audience of Two: What a Weekend App Taught Me About Software Economics
 Indie apps The Best Software I Use Has One User June 29, 2026
 The Best Software I Use Has One User
-AI coding I Built a Throwaway Tool to Cram Python in Two Days. The Lesson Wasn't About Python. May 1, 2026
-I Built a Throwaway Tool to Cram Python in Two Days. The Lesson Wasn't About Python.
 
 ---
 
@@ -1023,7 +1068,7 @@ The app asks for no permissions, so Android gives it no internet access. It has 
 What you type goes to the app you are typing in. The keyboard does not store it. Saved words stay on your tablet. An optional typing test records your taps and the text you type in it, on the tablet only, and you can delete those recordings in Settings.
 Some states, such as California and Texas, make apps ask the app store for the user’s age range. Where Google Play says that such a law applies to you, the app asks Google Play when you open it. It does nothing with the answer, because the keyboard is the same for every age.
 Read the privacy policy for the details.
-When can I get it? It is not out yet. It is coming to Google Play.
+Where can I get it? On Google Play , in the United States.
 What does it cost? $2.99, once. There is no subscription and there are no ads.
 Does it work on my tablet? It works on the BOOX Note Air6 C, the only tablet it is tested on. We cannot promise how it works on other models.
 Which languages does it have? English (US) only.
@@ -1466,4 +1511,4 @@ Or visit: philjohnstonii.com/contact
 ---
 
 Source: https://philjohnstonii.com
-Last updated: 2026-12-30
+Last updated: 2026-12-31
